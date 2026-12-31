@@ -44,7 +44,7 @@ jobs:
         include:
           - arch: aarch64
             platform: linux/arm64
-            base_image: ghcr.io/home-assistant/base-python:3.12-alpine3.22
+            base_image: ghcr.io/home-assistant/base-python:3.12-alpine3.23
 
     steps:
       - name: Checkout repository at tag
